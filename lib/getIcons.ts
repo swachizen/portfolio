@@ -26,6 +26,7 @@ import {
   SiTypescript,
   SiJavascript,
   SiTailwindcss,
+  SiResend,
   SiNodedotjs,
   SiExpress,
   SiSupabase,
@@ -116,6 +117,8 @@ const TECH_ICONS: Record<
 
   tailwind: SiTailwindcss,
   tailwindcss: SiTailwindcss,
+
+  resend: SiResend,
 
   bootstrap: SiBootstrap,
 
