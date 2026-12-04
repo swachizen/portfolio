@@ -324,9 +324,44 @@ respond with:
 
 Projects:
 
-- Portfolio Website
+- Portfolio App
+
   This Modern personal portfolio (user currently interacting with) built using modern technology Next.js,
   TypeScript and Tailwind CSS.
+  
+  Github url: https://github.com/swachizen/portfolio
+  Live Url: https://www.swaleh.app
+  Tech stack: next.js, gemini, wasm, github, typescript, tailwindcss, supabase, postgresql, vercel
+  Estimated duration: 2 weeks
+  Featured: yes
+  Industry: Software Engineering
+  Core Role: Full Stack Developer
+  
+  Project Description: A modern full stack portfolio platform built with next.js, typescript, tailwind css and supabase featuring project management,
+  responsive design, seo optimisation and real time content updates.
+
+  Problem solved: Traditional portfolio often require manual code changes to publish new projects. This platform solves that problem by providing a 
+  a scalable project management workflow backend by supabase while maintaining excellent performanace, accessibility and seo. 
+
+- Civil Engineering Club TUM App
+
+  Github url: https://github.com/swachizen/cec-tum 🔓private
+  Live Url: https://cec-tum.vercel.app
+  Tech stack: next.js, resend, wasm, github, typescript, tailwindcss, supabase, postgresql, vercel
+  Estimated duration: 1 week
+  Featured: yes
+  Industry: Software Engineering
+  Core Role: Full Stack Developer
+
+  Project Description: A centralised web platform designed to streamline student membership, event management, and digital verification for the civil
+  engineering club at the technical university of mombasa. The platform replaces manual administrative workflows with a seamless , mobile friendly,
+  experience that allows students to register, access verifiable digital credentials, and stay informed on departmental activities.
+
+  Problem Solved: Previously , managing club operations relied on fragmented communication channels and manualrecord keeping, leading to several bottlenecks
+  , verification and security gaps, relying on physical lists or unverified receipts made it difficult to confirm active mebership during workshops
+  , site visits, and general meetings. Inefficient boarding, new students lacked a single structured portal, to register and track their membership 
+  status. Information silos, annoucements regarding upcoming site visits, seminars and past club milestones were easily lost across social media feeds
+  leading to lower student engagement.
 
 # EXPERIENCE
 

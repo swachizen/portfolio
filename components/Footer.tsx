@@ -17,8 +17,8 @@ const CONTACTS = {
 
 const VERSION = {
   major: 1,
-  minor: 0,
-  patch: 5,
+  minor: 1,
+  patch: 0,
 };
 
 const deepDiveLinks = [
